@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <name>Asset Merge</name>
+  <key>assetmerge</key>
+  <state>beta</state>
+  <logo>https://raw.githubusercontent.com/KissWam/assetmerge/main/assetmerge.png</logo>
+
+  <description>
+    <short>
+      <en>Merge duplicate GLPI assets with a read-only preview and transactional execution</en>
+      <zh_CN>合并 GLPI 重复资产，提供只读预演与事务化执行</zh_CN>
+    </short>
+    <long>
+      <en>Asset Merge resolves duplicate records caused by manual entry alongside GLPI Agent inventory. It provides a read-only field-level preview (conflicts flagged for manual decision), a transactional merge engine that migrates all related data (tickets, software, disks, documents, contracts, infocoms) and soft-deletes the source record, field locks to prevent agent overwrite, and field-level infocom merging. The sentinel value "No Asset Information" in otherserial is treated as an empty placeholder and can be overwritten by a real source value without conflict.</en>
+      <zh_CN>Asset Merge 解决手工录入资产与 GLPI Agent 自动采集并存导致的重复记录问题。提供逐字段只读预演（冲突标注人工裁决）、事务化执行引擎（迁移工单/软件/磁盘/文档/合同/财务信息，源记录软删除）、防止 Agent 回写的字段锁，以及财务信息字段级合并。otherserial 的哨兵值 "No Asset Information" 视为空占位，可被真实值直接覆盖而不判冲突。</zh_CN>
+    </long>
+  </description>
+
+  <homepage>https://github.com/KissWam/assetmerge</homepage>
+  <download>https://github.com/KissWam/assetmerge/releases</download>
+  <issues>https://github.com/KissWam/assetmerge/issues</issues>
+  <readme>https://raw.githubusercontent.com/KissWam/assetmerge/main/README.md</readme>
+  <changelog>https://raw.githubusercontent.com/KissWam/assetmerge/main/CHANGELOG.md</changelog>
+
+  <authors>
+    <author>KISSWAM</author>
+  </authors>
+
+  <versions>
+    <version>
+      <num>0.2.0</num>
+      <compatibility>~12.0.0</compatibility>
+      <download_url>https://github.com/KissWam/assetmerge/releases/download/v0.2.0/assetmerge-0.2.0.zip</download_url>
+    </version>
+  </versions>
+
+  <langs>
+    <lang>en_GB</lang>
+    <lang>zh_CN</lang>
+  </langs>
+
+  <license>GPL v2+</license>
+
+  <tags>
+    <en>
+      <tag>assets</tag>
+      <tag>inventory</tag>
+      <tag>merge</tag>
+      <tag>duplicate</tag>
+    </en>
+  </tags>
+
+  <screenshots>
+    <screenshot>https://raw.githubusercontent.com/KissWam/assetmerge/main/assetmerge.png</screenshot>
+  </screenshots>
+</root>
